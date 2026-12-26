@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EminentTracker: eminent domain leads from public planning records</title>
+<meta name="description" content="EminentTracker finds parcels near planned public projects, and who owns them where county records publish it, while the project is still being planned. Built by eminent domain attorneys, for eminent domain attorneys.">
+<meta property="og:title" content="EminentTracker">
+<meta property="og:description" content="Built by eminent domain attorneys, for eminent domain attorneys. Find the land near a planned public project from public planning records.">
+<meta property="og:image" content="https://eminenttracker.com/img/overview.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7.5' fill='%231b2333'/%3E%3Cpath d='M8 5h16v4.200H12.200v13.600H24V27H8z' fill='%23fff'/%3E%3Cpath d='M12.200 13.900H32v4.200H12.200z' fill='%23e0662e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script src="auth-config.js"></script>
+<script src="track.js" defer></script>
+<script>if ((window.ET_AUTH || {}).url) document.documentElement.classList.add("auth-on");</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="./" aria-label="EminentTracker home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7.5" fill="#1b2333"/><path d="M8 5h16v4.200H12.200v13.600H24V27H8z" fill="#fff"/><path d="M12.200 13.900H32v4.200H12.200z" fill="#e0662e"/></svg><b>Eminent<span>Tracker</span></b></a>
+  <nav aria-label="Sections">
+    <a href="#how">What it does</a>
+    <a href="#mail">Mail</a>
+    <a href="#states">Coverage</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#about">Who built it</a>
+    <a href="blog/">Blog</a>
+  </nav>
+  <div class="bar-acts">
+    <a class="btn small ghost auth-only" href="login.html">Sign in</a>
+    <a class="btn small" href="signup.html"><span class="auth-off">Request access</span><span class="auth-only">Create account</span></a>
+  </div>
+</header>
+
+<main id="main">
+<div class="press-badge" style="padding:20px 16px 4px">
+<!-- Press coverage badge --><style>.bpx-w::before,.bpx-w::after,.bpx-w ::before,.bpx-w ::after{content:none!important}.bpx-a:hover .bpx-t,.bpx-a:focus-visible .bpx-t{--bpx-u:underline}.bpx-a:hover .bpx-c{--bpx-x:3px}.bpx-v:hover .bpx-p,.bpx-v:focus-within .bpx-p{--bpx-s:block}@keyframes bpx-n{0%,to{transform:translate(0,0)}40%{transform:translate(3px,-3px)}}.bpx-g:hover .bpx-e,.bpx-g:focus-visible .bpx-e{--bpx-m:bpx-n .48s cubic-bezier(.22,1,.36,1) 1}@media(prefers-reduced-motion:reduce){.bpx-g:hover .bpx-e,.bpx-g:focus-visible .bpx-e{--bpx-m:none}}@media(max-width:420px){.bpx-w{--bpx-h:none;--bpx-k:20px}}@container (max-width:560px){.bpx-k{--bpx-k:56px;--bpx-e:80px;--bpx-i:12px;--bpx-j:20px}}@container (max-width:420px){.bpx-k{--bpx-h:none;--bpx-k:20px}}@media(max-width:420px){.bpx-w{--bpx-c:128px;--bpx-p:50%}}@container (max-width:560px){.bpx-k{--bpx-c:148px}}@container (max-width:420px){.bpx-k{--bpx-c:128px;--bpx-p:50%}}</style><div class="bpx-w" style="all:initial!important;box-sizing:border-box!important;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif!important;font-size:14px!important;line-height:1.4!important;color:#14162b!important;display:block!important;width:100%!important;container-type:inline-size!important"><div class="bpx-k" style="all:unset!important;position:relative!important;display:flex!important;flex-direction:column!important;align-items:center!important;gap:14px!important;box-sizing:border-box!important;width:100%!important;max-width:760px!important;margin:0 auto!important;padding:26px var(--bpx-k,104px) 18px!important;background:#fff!important;border:1px solid #e3e5ee!important;border-radius:14px!important;box-shadow:0 18px 50px rgba(0,0,0,.07)!important"><img class="bpx-h" src="https://img.brandpush.co/badge/3fb10293-8878-4ce5-5496-cef376fe9300.svg" alt="" style="all:unset!important;display:var(--bpx-h,block)!important;position:absolute!important;top:50%!important;height:var(--bpx-e,120px)!important;opacity:.22!important;left:var(--bpx-i,30px)!important;transform:translateY(-50%)!important"><img class="bpx-h" src="https://img.brandpush.co/badge/3fb10293-8878-4ce5-5496-cef376fe9300.svg" alt="" style="all:unset!important;display:var(--bpx-h,block)!important;position:absolute!important;top:50%!important;height:var(--bpx-e,120px)!important;opacity:.22!important;right:var(--bpx-i,30px)!important;transform:translateY(-50%) scaleX(-1)!important"><span style="all:unset!important;display:flex!important;align-items:center!important;gap:14px!important;width:100%!important"><span aria-hidden="true" style="all:unset!important;flex:1!important;height:1px!important;background:#e3e5ee!important"></span><span style="all:unset!important;font-size:13px!important;font-weight:700!important;letter-spacing:.22em!important;text-transform:uppercase!important;white-space:nowrap!important;color:#14162b!important">As seen on</span><span aria-hidden="true" style="all:unset!important;flex:1!important;height:1px!important;background:#e3e5ee!important"></span></span><span style="all:unset!important;display:block!important;width:100%!important;text-align:center!important;text-wrap:balance!important"><a href="https://markets.businessinsider.com/eminenttracker-gives-eminent-domain-attorneys-an-early-view-of-properties-in-the-path-of-planned-public-projects-across-34-states/89213048-vf3iqm" target="_blank" rel="noopener" style="all:unset!important;display:inline-flex!important;align-items:center!important;min-height:44px!important;justify-content:center!important;box-sizing:border-box!important;width:min(var(--bpx-c,164px),var(--bpx-p,33.333%))!important;padding:0 14px!important;margin:5px 0!important;vertical-align:middle!important;cursor:pointer!important"><img src="https://img.brandpush.co/badge/1ec59321-8e61-4837-f6be-dfc708214e00.svg" alt="Business Insider" loading="lazy" style="all:unset!important;flex:none!important;height:36px!important;max-width:min(132px,100%)!important;object-fit:contain!important"></a><a href="https://apnews.com/press-release/marketersmedia/press-release-06ca84cf9bdab31fba249671bc9a9bd1" target="_blank" rel="noopener" style="all:unset!important;display:inline-flex!important;align-items:center!important;min-height:44px!important;justify-content:center!important;box-sizing:border-box!important;width:min(var(--bpx-c,164px),var(--bpx-p,33.333%))!important;padding:0 14px!important;margin:5px 0!important;vertical-align:middle!important;cursor:pointer!important"><img src="https://img.brandpush.co/badge/58504989-f608-481b-f90d-7effda94b900.svg" alt="AP News" loading="lazy" style="all:unset!important;flex:none!important;height:36px!important;max-width:min(132px,100%)!important;object-fit:contain!important"></a><a href="https://ipsnews.net/business/2026/12/14/eminenttracker-gives-eminent-domain-attorneys-an-early-view-of-properties-in-the-path-of-planned-public-projects-across-34-states/" target="_blank" rel="noopener" style="all:unset!important;display:inline-flex!important;align-items:center!important;min-height:44px!important;justify-content:center!important;box-sizing:border-box!important;width:min(var(--bpx-c,164px),var(--bpx-p,33.333%))!important;padding:0 14px!important;margin:5px 0!important;vertical-align:middle!important;cursor:pointer!important"><img src="https://img.brandpush.co/badge/3913d1ea-6e2f-45f7-2440-2338c81c8b00.svg" alt="Inter Press Service" loading="lazy" style="all:unset!important;flex:none!important;height:36px!important;max-width:min(132px,100%)!important;object-fit:contain!important"></a><a href="https://www.streetinsider.com/The+Financial+Capital/EminentTracker+Gives+Eminent+Domain+Attorneys+an+Early+View+of+Properties+in+the+Path+of+Planned+Public+Projects+Across+34+States/27470175.html" target="_blank" rel="noopener" style="all:unset!important;display:inline-flex!important;align-items:center!important;min-height:44px!important;justify-content:center!important;box-sizing:border-box!important;width:min(var(--bpx-c,164px),var(--bpx-p,33.333%))!important;padding:0 14px!important;margin:5px 0!important;vertical-align:middle!important;cursor:pointer!important"><img src="https://img.brandpush.co/badge/88b67e99-320d-4465-b159-1f7ff354e900.svg" alt="Street Insider" loading="lazy" style="all:unset!important;flex:none!important;height:36px!important;max-width:min(132px,100%)!important;object-fit:contain!important"></a><a href="https://www.newsbreak.com/dmr-news-321522575/5069429593003-eminenttracker-gives-eminent-domain-attorneys-an-early-view-of-properties-in-the-path-of-planned-public-projects-across-34-states" target="_blank" rel="noopener" style="all:unset!important;display:inline-flex!important;align-items:center!important;min-height:44px!important;justify-content:center!important;box-sizing:border-box!important;width:min(var(--bpx-c,164px),var(--bpx-p,33.333%))!important;padding:0 14px!important;margin:5px 0!important;vertical-align:middle!important;cursor:pointer!important"><img src="https://img.brandpush.co/badge/0586c905-1ff2-4a60-463d-4fb461105600.svg" alt="NewsBreak" loading="lazy" style="all:unset!important;flex:none!important;height:36px!important;max-width:min(132px,100%)!important;object-fit:contain!important"></a><a href="https://www.bignewsnetwork.com/news/279504841/eminenttracker-gives-eminent-domain-attorneys-an-early-view-of-properties-in-the-path-of-planned-public-projects-across-34-states" target="_blank" rel="noopener" style="all:unset!important;display:inline-flex!important;align-items:center!important;min-height:44px!important;justify-content:center!important;box-sizing:border-box!important;width:min(var(--bpx-c,164px),var(--bpx-p,33.333%))!important;padding:0 14px!important;margin:5px 0!important;vertical-align:middle!important;cursor:pointer!important"><img src="https://img.brandpush.co/badge/e001485f-1eea-4044-55ad-acadd3bf7a00.svg" alt="Big News Network" loading="lazy" style="all:unset!important;flex:none!important;height:36px!important;max-width:min(132px,100%)!important;object-fit:contain!important"></a></span></div></div><!-- End of press coverage badge -->
+</div>
+<section class="hero in" aria-labelledby="title">
+  <div>
+    <h1 id="title">Find eminent domain leads and mail the owners, in one place</h1>
+    <p class="lede">EminentTracker reads public project plans every day, finds the parcels near each mapped project and, where county records publish them, gives you the owner’s name and mailing address. Then send that owner a postcard or a letter in your firm’s name without leaving the site: we print it and mail it first class.</p>
+    <div class="acts">
+      <a class="btn" href="signup.html"><span class="auth-off">Request access</span><span class="auth-only">Create account</span></a>
+      <a class="btn ghost auth-only" href="login.html">Sign in</a>
+    </div>
+    <p class="by"><b>Built by eminent domain attorneys, for eminent domain attorneys.</b> Made inside a working practice, for the way condemnation cases are actually found.</p>
+  </div>
+  <figure><div class="crop"><img src="img/overview.jpg" width="2160" height="1350" fetchpriority="high" alt="EminentTracker showing planned public projects on a map and a ranked table of affected parcels with their owners of record. Sample owner names and addresses are shown."></div><figcaption>Owner names and addresses shown are samples.</figcaption></figure>
+</section>
+
+<section class="band in" id="about" aria-labelledby="about-h">
+  <div class="about"><figure class="portrait"><img src="img/william-duerr.jpg" width="480" height="480" loading="lazy" alt="William Christopher Duerr"></figure>
+    <div>
+      <h2 id="about-h">Built by people who practice eminent domain</h2>
+      <p>We are eminent domain professionals who built EminentTracker for our own cases. It follows how a taking unfolds, from the planning list to the declaration of taking, and ranks parcels the way a condemnation lawyer would.</p>
+      <p class="sig"><b>William Christopher Duerr</b>Eminent domain attorney, Duerr Law, PC</p>
+    </div>
+  </div>
+</section>
+
+<div class="in"><p class="today">On file today: <b>613,063</b> parcels along <b>16,643</b> planned projects, <b>585,264</b> with an owner of record. Updated every day.</p></div>
+
+<section class="band in" id="how" aria-labelledby="how-h">
+  <h2 id="how-h">What it does for your practice</h2>
+  <ul class="three">
+    <li><h3>Find owners early</h3>
+      <p>See which owners a planned road, bridge or pipeline may reach, often before any offer.</p></li>
+    <li><h3>Owner of record, ready to mail</h3>
+      <p>Owner, mailing address, boundary and value where public records have them, ranked by our automated estimate of land need.</p></li>
+    <li><h3>Mail in your firm’s name</h3>
+      <p>Postcards and letters from one template, attorney-advertising notice included. No territory is exclusive.</p></li>
+  </ul>
+</section>
+
+<section class="band in" id="mail" aria-labelledby="mail-h">
+  <h2 id="mail-h">From lead to mailbox in one place</h2>
+  <p class="lede">No export to a mail house: pick the owners, choose a piece, and it goes out in your firm’s name.</p>
+  <ol class="three steps">
+    <li><h3>1. Pick the owners</h3>
+      <p>One parcel or a whole project. Owners you already mailed are flagged.</p></li>
+    <li><h3>2. Choose a postcard or letter</h3>
+      <p>Your wording, letterhead and footer. You see the exact piece first.</p></li>
+    <li><h3>3. We print and mail it</h3>
+      <p>First class, with your return address, recorded in your account.</p></li>
+  </ol>
+</section>
+
+<section class="band in" id="states" aria-labelledby="states-h">
+  <h2 id="states-h">What is in each state today</h2>
+  <p class="lede">Check your state before you subscribe. These are the live counts as of December 26, 2026, and they grow every day. States whose public records are still too thin to be useful are not listed; they open when they are.</p>
+  <div class="tablewrap cov"><table>
+    <thead><tr><th scope="col">State</th><th scope="col">Data rating</th><th scope="col">Planned projects</th><th scope="col">Parcels in their path</th><th scope="col">Parcels with a named owner</th><th scope="col">Owners with a mailing address</th></tr></thead>
+    <tbody><tr><th scope="row">Alaska</th><td><span class="grade g-D">D</span></td><td>198</td><td>7,319</td><td>7,204</td><td>3,263</td></tr><tr><th scope="row">Connecticut</th><td><span class="grade g-B">B-</span></td><td>415</td><td>14,310</td><td>13,754</td><td>11,208</td></tr><tr><th scope="row">Delaware</th><td><span class="grade g-C">C</span></td><td>290</td><td>9,032</td><td>9,028</td><td>8,323</td></tr><tr><th scope="row">Georgia</th><td><span class="grade g-C">C+</span></td><td>1,533</td><td>29,456</td><td>29,376</td><td>26,725</td></tr><tr><th scope="row">Indiana</th><td><span class="grade g-D">D-</span></td><td>495</td><td>4,944</td><td>4,901</td><td>4,278</td></tr><tr><th scope="row">Louisiana</th><td><span class="grade g-C">C-</span></td><td>252</td><td>11,624</td><td>11,546</td><td>10,797</td></tr><tr><th scope="row">Maine</th><td><span class="grade g-D">D-</span></td><td>273</td><td>20,903</td><td>12,099</td><td>8,004</td></tr><tr><th scope="row">Massachusetts</th><td><span class="grade g-A">A</span></td><td>590</td><td>59,510</td><td>58,854</td><td>50,790</td></tr><tr><th scope="row">Minnesota</th><td><span class="grade g-D">D+</span></td><td>170</td><td>9,153</td><td>8,424</td><td>6,913</td></tr><tr><th scope="row">Missouri</th><td><span class="grade g-D">D-</span></td><td>243</td><td>3,693</td><td>3,691</td><td>3,008</td></tr><tr><th scope="row">New York</th><td><span class="grade g-D">D+</span></td><td>231</td><td>7,635</td><td>7,579</td><td>6,695</td></tr><tr><th scope="row">North Dakota</th><td><span class="grade g-D">D</span></td><td>74</td><td>3,895</td><td>3,709</td><td>3,367</td></tr><tr><th scope="row">Oklahoma</th><td><span class="grade g-C">C-</span></td><td>1,197</td><td>16,966</td><td>16,929</td><td>13,789</td></tr><tr><th scope="row">Pennsylvania</th><td><span class="grade g-C">C</span></td><td>405</td><td>36,925</td><td>24,538</td><td>20,645</td></tr><tr><th scope="row">Rhode Island</th><td><span class="grade g-D">D-</span></td><td>472</td><td>1,305</td><td>1,295</td><td>1,168</td></tr><tr><th scope="row">Texas</th><td><span class="grade g-A">A</span></td><td>7,321</td><td>330,591</td><td>327,045</td><td>296,672</td></tr><tr><th scope="row">Vermont</th><td><span class="grade g-C">C</span></td><td>25</td><td>2,516</td><td>2,485</td><td>2,311</td></tr><tr><th scope="row">Virginia</th><td><span class="grade g-D">D+</span></td><td>2,268</td><td>14,778</td><td>14,700</td><td>13,331</td></tr><tr><th scope="row">Wisconsin</th><td><span class="grade g-B">B-</span></td><td>152</td><td>27,046</td><td>26,892</td><td>23,057</td></tr><tr><th scope="row">Wyoming</th><td><span class="grade g-D">D+</span></td><td>39</td><td>1,462</td><td>1,215</td><td>1,116</td></tr></tbody>
+    <tfoot><tr><th scope="row">All 20 states</th><td></td><td>16,643</td><td>613,063</td><td>585,264</td><td>515,460</td></tr></tfoot>
+  </table></div>
+  <p class="covnote"><b>Data rating</b> runs from A+ to D-. Half of it is how much there is: planned projects, parcels in their path, named owners and owners with an address. Half is how much of what is planned ends in an owner you can write to. Where state law limits owner records, the rating is low and stays low.</p>
+  <p class="covnote">A project is counted once it scores as likely to need land. Owner names come from county and state parcel files, and some counties do not publish them. Where they do not, the parcel is shown without an owner.</p>
+</section>
+
+<section class="band in" id="pricing" aria-labelledby="pricing-h">
+  <h2 id="pricing-h">Pricing</h2>
+  <p class="lede">Each plan covers your whole firm, with every lead, owner record and outreach tool.</p>
+  <div class="plans">
+    <div class="plan">
+      <h3>Single state</h3>
+      <p class="price"><b>$499</b>per month</p>
+      <p>Every lead, owner record and outreach tool for the one state you choose.</p>
+      <a class="btn" href="signup.html">Choose single state</a>
+      <p class="alt">Pay annually and save 20%: $399.20 a month, billed as $4,790.40 once a year (regular price $5,988). <a href="signup.html?bill=year">Choose annual</a></p>
+    </div>
+    <div class="plan best">
+      <h3>All 20 available states</h3>
+      <p class="price"><b>$999</b>per month</p>
+      <p>Every state available today (20), with each new state included as it opens.</p>
+      <a class="btn" href="signup.html?plan=all">Choose all states</a>
+      <p class="alt">Pay annually and save 20%: $799.20 a month, billed as $9,590.40 once a year (regular price $11,988). <a href="signup.html?plan=all&amp;bill=year">Choose annual</a></p>
+    </div>
+  </div>
+  <p class="fine">States come online as their public records are connected; the states available now are listed when you sign up. Mail is optional and paid for with prepaid credits: $1.25 to $1.45 a postcard and $2.50 to $2.90 a letter, printing and first-class postage included. Cancel any time from your account page; your plan stays open to the end of the period you paid for, and payments, including yearly payments, are not refunded.</p>
+</section>
+
+<section class="cta" aria-labelledby="cta-h">
+  <div class="in">
+    <div><h2 id="cta-h">See who is in the path of the next project</h2>
+      <p><span class="auth-off">Tell us where you practice and we will set your firm up.</span><span class="auth-only">Create your firm’s account in about a minute.</span></p></div>
+    <a class="btn accent" href="signup.html"><span class="auth-off">Request access</span><span class="auth-only">Create account</span></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <span>© 2026 EminentTracker, a product of Duerr Imports, LLC</span>
+    <nav aria-label="Footer"><a href="blog/">Blog</a><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy</a><a href="compliance.html">Compliance</a><a href="privacy.html#owners">Property owners: opt out</a><a href="signup.html">Sign up</a><a class="auth-only" href="login.html">Sign in</a><a href="mailto:info@eminenttracker.com?subject=EminentTracker">Contact</a><a href="https://www.linkedin.com/company/eminenttracker/" target="_blank" rel="noopener">LinkedIn</a></nav>
+    <div class="rules">
+      <p><b>Rules this service is run under.</b> Subscribers agree to follow them; the software enforces the ones it can. <a href="compliance.html">Read the full compliance page.</a></p>
+      <ul>
+        <li>State rules of professional conduct on lawyer advertising and solicitation (American Bar Association Model Rules 7.1 to 7.3 and each state’s version)</li>
+        <li>CAN-SPAM Act for commercial email</li>
+        <li>Telephone Consumer Protection Act, the National Do Not Call Registry and state telemarketing laws</li>
+        <li>Fair Credit Reporting Act: data may not be used for credit, employment, insurance or tenant decisions</li>
+        <li>Deceptive Mail Prevention and Enforcement Act and U.S. Postal Service mailing standards</li>
+        <li>State privacy laws and each public agency’s terms for using its records</li>
+      </ul>
+    </div>
+    <p class="legal">EminentTracker is a research and marketing tool for licensed attorneys. It is not a law firm, does not give legal advice and does not create an attorney-client relationship. Records come from public sources and can be incomplete or out of date. A project on a planning list may never take any land, and appearing here does not mean a property will be taken. Map data © OpenStreetMap contributors.</p>
+  </div>
+</footer>
+</body>
+</html>
